@@ -5,15 +5,13 @@ Cross-chain swap and bridge toolkit skill for AI coding agents. Provides compreh
 ## Installation
 
 ```bash
-npx skills add your-username/li.fi
+curl -sL skills.sh/i | sh -s -- 0xSardius/li.fi
 ```
 
-Or install for a specific agent:
+Or using npx:
 
 ```bash
-npx skills add your-username/li.fi -a claude-code
-npx skills add your-username/li.fi -a cursor
-npx skills add your-username/li.fi -a codex
+npx @anthropic-ai/claude-code skills add 0xSardius/li.fi
 ```
 
 ## What This Skill Provides
